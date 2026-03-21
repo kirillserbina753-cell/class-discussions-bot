@@ -44,3 +44,6 @@ FORMAT_DEBATE = "debate"
 TIMING_PREP = 1
 TIMING_SPEECH = 2
 TIMING_QUESTIONS = 1
+
+# Комнаты для групп (каждая комната — отдельная «группа» в классе)
+NUM_ROOMS = 8
